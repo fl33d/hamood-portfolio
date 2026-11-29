@@ -1,6 +1,8 @@
 # hamood — personal portfolio
 
-A responsive personal portfolio for Hamood, a 14-year-old developer. The site is source-first: semantic HTML, separate CSS, TypeScript compiled to browser JavaScript, inline SVG marks, and a small Node.js preview server. Cloudflare Pages builds the editable source into a separate `dist/` directory.
+A responsive personal portfolio for Hamood, focused on software projects, full-stack development and systems. The site is source-first: semantic HTML, separate CSS, TypeScript compiled to browser JavaScript, inline SVG marks, and a small Node.js preview server. Cloudflare Pages builds the editable source into a separate `dist/` directory.
+
+> This repository is an earlier portfolio copy. The canonical portfolio and active source are [hamood.uk](https://hamood.uk) and [fl33d/hamood-site](https://github.com/fl33d/hamood-site).
 
 ## Page
 

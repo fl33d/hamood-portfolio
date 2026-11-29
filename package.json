@@ -1,0 +1,20 @@
+{
+  "name": "hamood-personal-portfolio",
+  "private": true,
+  "version": "1.5.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check src/generated/main.js && node --check server.mjs && node --check scripts/build-preview.mjs && node --check scripts/build-cloudflare.mjs",
+    "build:js": "tsc --target ES2022 --module ESNext --lib ES2022,DOM,DOM.Iterable --strict --skipLibCheck --noEmit false --outDir src/generated src/main.ts",
+    "build": "npm run build:js && node scripts/build-cloudflare.mjs && node scripts/build-preview.mjs",
+    "build:pages": "npm run build:js && node scripts/build-cloudflare.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

@@ -61,6 +61,8 @@ The Cloudflare Pages output keeps separate files: `dist/index.html`, `dist/src/s
 
 See [DEPLOY-CLOUDFLARE.md](DEPLOY-CLOUDFLARE.md) for the exact Git-integrated build configuration, domain connection requirements and DNS safety checklist.
 
+The production Pages project watches `main`, runs `npm run build:pages`, and publishes `dist/`; Node.js is pinned in `.node-version`.
+
 ## IONOS fallback
 
 For a static upload to an IONOS Linux Webspace document root, use `deploy/index.html` only. See [DEPLOY-IONOS.md](DEPLOY-IONOS.md). The Cloudflare Pages route is preferred for Git-based automatic deployments.
